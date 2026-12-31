@@ -10,6 +10,8 @@ rows = [
 	["2026-12-05", "Rent", "800"],
 	["2026-12-06", "transport", "abc"],
 	["2026-12-03", "Transport", "3.20"],
+	["", "", ""],
+	["2026-12-04", "Entertainment", "-0.23"]
 ]
 with open("expense.csv", "w", newline="") as file:
 	writer = csv.writer(file)
